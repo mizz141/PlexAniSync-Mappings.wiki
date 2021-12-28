@@ -5,6 +5,8 @@ This is easiest done with the [Community Applications](https://forums.unraid.net
 
 There are already defaults set for the Mappings, so no adjustment is needed from that side, the descriptions should also include any relevant links and tutorials.
 
+The Anilist token can be gotten from here: https://anilist.co/api/v2/oauth/authorize?client_id=1549&response_type=token
+
 
 **Installation of the Mappings**
 
