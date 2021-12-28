@@ -1,12 +1,10 @@
 
 First you need to install the PlexAniSync Docker, if you have that already, you can skip this section.
 
-This is easiest done with the [Community Applications](https://forums.unraid.net/topic/38582-plug-in-community-applications/) plugin. (Installation from dockerHub must be enabled).
-*NOTE: The Official version isn't updated anymore, I suggest getting [this version](https://hub.docker.com/repository/docker/mizz141/plexanisync-mizz141) instead.* 
+This is easiest done with the [Community Applications](https://forums.unraid.net/topic/38582-plug-in-community-applications/) plugin. Simply search "PlexAniSync."
 
-Enter the Variables according to the [dockerHub](https://hub.docker.com/repository/docker/mizz141/plexanisync-mizz141)
+There are already defaults set for the Mappings, so no adjustment is needed from that side, the descriptions should also include any relevant links and tutorials.
 
-Configure the Path to be in your AppData folder named `PlexAniSync-Mappings`.
 
 **Installation of the Mappings**
 
