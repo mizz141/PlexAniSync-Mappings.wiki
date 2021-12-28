@@ -1,4 +1,3 @@
-
 First you need to install the PlexAniSync Docker, if you have that already, you can skip this section.
 
 This is easiest done with the [Community Applications](https://forums.unraid.net/topic/38582-plug-in-community-applications/) plugin. Simply search "PlexAniSync."
@@ -16,11 +15,17 @@ In the unRAID webterminal, input the following commands to clone the git reposit
 
 ```
 cd /mnt/user/appdata/
+cd PlexAniSync
+git clone https://github.com/mizz141/PlexAniSync-Mappings.git
+```
+This will move into your directory of the PlexAniSync docker and copy all files from the repository into this directory. If there isn't a directory, execute this command:
+
+```
+cd /mnt/user/appdata/
 mkdir PlexAniSync
 cd PlexAniSync
 git clone https://github.com/mizz141/PlexAniSync-Mappings.git
 ```
-This will create a `PlexAniSync-Mappings` directory in your appdata share as a nested folder of the PlexAniSync docker and copy all files from the repository into this directory.
 
 You may need to configure default git configurations for it to pull automatically without any additional arguments on the `git pull` command. If you are never going to make changes with the repository and only want to grab changes, you should input the following command in your unRAID webterminal to only fast forward your repository whenever there are new changes:
 
@@ -40,9 +45,9 @@ Now, to finally automate the whole process, create a script with a name (preferr
 #!/bin/bash
 cd /mnt/user/appdata/PlexAniSync/PlexAniSync-Mappings
 git pull origin master
-docker restart plexanisync-mizz141
+docker restart PlexAniSync
 ```
-The Script will cd into the appdata folder you created, pull the latest changes for the repository from GitHub, and restart the Docker Container.
+The Script will cd into the appdata folder, pull the latest changes for the repository from GitHub, and restart the Docker Container.
 
 You can set the update interval to whatever you like, best results are gained with a Daily interval. It's recommended to test-run the script for any errors, most commonly a misnamed container or wrong filepath.
 
