@@ -7,6 +7,7 @@
 | A Certain Magical Index |  Series | S01, S02, S03 | Index, Index II, Index III |  |
 | A Certain Scientific Railgun |  Series | S01, S02, S03 | Railgun, Railgun S, Railgun T |  |
 | A Silent Voice: The Movie | Movie | Movie | A Silent Voice |  |
+| Ah! My goddess | Series | S01,S02 | Oh! My Goddess(2005), Oh! My Goddess: Flights of Fancy |  |
 | AJIN | Series | S01, S02 | Ajin Demi-Human, Ajin Demi-Human 2 |  |
 | Akebi's Sailor Uniform | Series | S01 | Akebi-chan no Serafuku | |
 | Aldnoah.Zero | Series | S01 | S01 + S02 | AniList treats this as two seasons |  |
@@ -17,6 +18,7 @@
 | Back Street Girls | Series | S01 | Back Street Girls -GOKUDOLLS-|  |
 | Basilisk | Series | S01 | Basilisk: The Ouka Ninja Scrolls |  |
 | BEASTARS | Series | S01, S02 | S01, S02 |  |
+| Because I Don't Like My Big Brother at All! | Series | S01 | I don't like my big brother at all!! |  |
 | Beelzebub | Series | S01 | Beelzebub |  |
 | Black Butler | Series | S01, S02, S03 | S01, S02, Book of Circus |  |
 | Black Lagoon | Series | S01 | S01, The Second Barrage |  |
