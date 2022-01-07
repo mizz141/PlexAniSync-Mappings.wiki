@@ -72,9 +72,11 @@
 | Ghost in the Shell Arise - Border 4: Ghost Stands Alone | Movie | S01 | S01 |  |
 | Ghost in the Shell Arise - Border 5: Pyrophoric Cult | Movie | S01 | S01 | Not on AniList, so commented out. |
 | Girl School.: St. Girls Square Academy | TV Shorts | S01 | Garugaku.: Sei Girls Square Gakuin | |
-| Gunslinger Girl | Series | S01, S02 | S01, S02 |  |
+| Girls' Frontline | TV Shorts | S01, S02 | Healing Chapter, Madness Chapter | |
+| Girls' Frontline | Series | S01 | S01 | 2022 Series |
 | Gintama | Series | S01-S04, S05, S06, S07, S08, S09, S10 | S01, S02, S03, S04, S05, Slip Arc, Silver Soul Arc + Silver Soul Arc Second Half War |  |
 | Grimgar of Fantasy & Ash | Series | S01 | S01 |  |
+| Gunslinger Girl | Series | S01, S02 | S01, S02 |  |
 | Haikyu!! | Series | S01, S02, S03, S04 | S01, S02, Karasuno VS Shiratorizawa, To the Top 1 + To the Top 2 |  |
 | Hamatora | Series | S01, S02 | S01, S02 |  |
 | Highschool DxD | Series | S01, S02, S03, S04 | S01, NEW, BorN, HERO |  |
