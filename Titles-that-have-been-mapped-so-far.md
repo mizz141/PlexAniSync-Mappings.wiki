@@ -186,6 +186,7 @@
 | Vampire Knight | Series | S01 | S01 |  |
 | When They Cry - Higurashi | Series | S01, S02, S03 | Ni, Kai, Rei | Seperate entries for Ni, Kai, Rei and the new Gou and Sotsu. |
 | With a Fogie Reincarnated as a Pretty Fantasy Girl | Series | S01 | Fantasy Bishoujo Juniku Ojisan to | |
+| World's End Harem | Series | S01 | S01 |  |
 | WXIII: Patlabor The Movie 3 | Movie | S01 | S01 |  |
 | Yamada-kun and the Seven Witches (2015) | Series | S01 | S01 |  |
 | Yozakura Quartet | Series | S01 | S01 |  |
