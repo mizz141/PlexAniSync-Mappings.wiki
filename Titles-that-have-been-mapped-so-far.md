@@ -118,7 +118,98 @@
 | Miss Kuroitsu From the Monster Development Department | Series | S01 | Kaijin Kaihatsubu no Kuroitsu-san| | |
 | Monogatari | Series | S01, S02, S03, S04, S05 | Bakemonogatari, Nisemonogatari, Monogatari Series Second Season, Owarimonogatari, Owarimonogatari Second Season | Monogatari Series Second Season has 26 (includes 3 special episodes) episodes listed on Anilist while only 23 (excludes Special, lists them as Season 0 instead) episodes on TVDB, hence Anilist Episode 4 mapped to TVDB Episode 1. |
 | Mob Psycho 100 | Series | S01, S02, S03 | S01, S02, S03 | |
-| Mobile Suit Gundam 00 | Series | S01, S02 | S01, S02 |
+| Mobile Suit Gundam 00 | Gundam | S01, S02 | S01, S02 | Start of the Gundam category, needs overhaul later |  |
+| Mobile Suit Gundam The Origin | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam The Origin - Advent of the Red Comet | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam I | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam II: Soldiers of Sorrow | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam III: Encounters in Space | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Thunderbolt | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Thunderbolt 2 | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Thunderbolt: December Sky | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Thunderbolt: Bandit Flower | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: The 08th MS Team | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: The 08th MS Team - Miller's Report | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: The 08th MS Team - Battle in Three Dimensions | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: More Information on the Universal Century | Gundam | S01 | S01 |  |
+| 30th GUNDAM PERFECT MISSION | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam MS IGLOO: The Hidden One Year War | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam MS IGLOO: Apocalypse 0079 | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam MS IGLOO 2: Gravity of the Battlefront | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam 0080: War in the Pocket | Gundam | S01 | S01 |  |
+| ALL THAT GUNDAM | Gundam | S01 | S01 |  |
+| Kidou Senshi Gundam Battlefield Record: Avant-Title | Gundam | S01 | S01 |  |
+| Gundam EVOLVE | Gundam | S01 | S01 |  |
+| Gundam: Mission To The Rise | Gundam | S01 | S01 |  |
+| Kidou Senshi Gundam G40 | Gundam | S01 | S01 |  |
+| Ring of Gundam | Gundam | S01 | S01 |  |
+| Kidou Senshi Gundam: Cucuruz Doan no Shima | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam 0083: Stardust Memory | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam 0083: The Afterglow Of Zeon | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam 0083: Stardust Memory - Mayfly of Space | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam 0083: Stardust Memory - Mayfly of Space 2 | Gundam | S01 | S01 |  |
+| Mobile Suit Zeta Gundam | Gundam | S01 | S01 |  |
+| Mobile Suit Zeta Gundam: A New Translation I - Heir to the Stars | Gundam | S01 | S01 |  |
+| Mobile Suit Zeta Gundam: A New Translation II - Lovers | Gundam | S01 | S01 |  |
+| Mobile Suit Zeta Gundam: A New Translation III - Love Is the Pulse of the Stars | Gundam | S01 | S01 |  |
+| Gundam Neo Experience 0087: Green Divers | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam ZZ | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam ZZ: GUNDAM FRAG | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: Char's Counterattack | Gundam | S01 | S01 |  |
+| Akai Shouzou: Char, Soshite Frontal e | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam UC | Gundam | S01 | S01 |  |
+| MOBILE SUIT GUNDAM UNICORN RE:0096 | Gundam | S01 | S01 |  |
+| MOBILE SUIT GUNDAM: Twilight AXIS | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: Twilight Axis - Red Blur | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Narrative | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: Hathaway's Flash | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam F91 | Gundam | S01 | S01 |  |
+| Mobile Suit Victory Gundam | Gundam | S01 | S01 |  |
+| Kidou Senshi Gundam UC Perfectibility | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam UC: One of Seventy Two | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Iron Blooded Orphans | Gundam | S01, S02 | S01, S02 |  |
+| Mobile Suit Gundam Seed | Gundam | S01, S02 | S01, S02 |  |
+| Mobile Suit Gundam Seed: After-Phase Between the Stars | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Seed Destiny Final Plus: The Chosen Future | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Seed C.E.73: Stargazer | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Seed MSV Astray | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Seed Special Edition | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Mini Seed Gundam Seed Character Theater | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Seed Destiny Special Edition | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Seed Destiny Final Plus: The Chosen Future | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Wing | Gundam | S01, S02 | S01, S02 |  |
+| Mobile Suit Gundam Wing: Endless Waltz | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Wing: Operation Meteor | Gundam | S01 | S01 |  |
+| Shin Kidou Senki Gundam W: Frozen Teardrop Picture Drama - Tsuginaru Tatakai | Gundam | S01 | S01 |  |
+| After War Gundam X | Gundam | S01 | S01 |  |
+| Mobile Fighter G Gundam | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam AGE | Gundam | S01 | S01 |  |
+| Kidou Senshi Gundam AGE: Memory of Eden | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam Turn A | Gundam | S01 | S01 |  |
+| Turn A Gundam I: Earth Light | Gundam | S01 | S01 |  |
+| Turn A Gundam II: Moonlight Butterfly | Gundam | S01 | S01 |  |
+| Gundam: Reconguista in G | Gundam | S01 | S01 |  |
+| Reconguista in G the Movie I Go! Core Fighter | Gundam | S01 | S01 |  |
+| Reconguista in G the Movie II Bellri's Fierce Charge | Gundam | S01 | S01 |  |
+| Gundam: G no Reconguista III - Uchuu kara no Isan | Gundam | S01 | S01 |  |
+| Gundam: G no Reconguista - From the Past to the Future | Gundam | S01 | S01 |  |
+| Mobile Suit Gakuen: G-Reco Koushien | Gundam | S01, S02 | S01, S02 |  |
+| Gundam Build Fighters | Gundam | S01 | S01 |  |
+| Gundam Build Fighters: GM's Counterattack | Gundam | S01 | S01 |  |
+| Gundam Build Fighters: Battlogue | Gundam | S01 | S01 |  |
+| Gundam Build Fighters Try | Gundam | S01 | S01 |  |
+| GUNDAM BUILD FIGHTERS TRY: Island Wars | Gundam | S01 | S01 |  |
+| Gundam Build Divers Prologue | Gundam | S01 | S01 |  |
+| Gundam Build Divers | Gundam | S01 | S01 |  |
+| Gundam Build Divers Re:RISE | Gundam | S01, S02 | S01, S02 |  |
+| Gundam Build Divers Battlogue | Gundam | S01 | S01 |  |
+| Gundam Breaker Battlogue | Gundam | S01 | S01 |  |
+| Gundam vs Hello Kitty | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: The Light of Life Chronicle U.C. | Gundam | S01 | S01 |  |
+| The Impression of First GUNDAM | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam: THE WITCH FROM MERCURY | Gundam | S01 | S01 |  |
+| Mobile Suit Gundam UC: Episode EX - Hyakunen no Kodoku | Gundam | S01 | S01 | End of the Gundam category |  |
 | Mushoku Tensei: Jobless Reincarnation | Series | S01 | S01P1 + S01P2 |  |
 | Muhyo & Roji's Bureau of Supernatural Investigation | Series | S01, S02 | S01, S02 |  |
 | My Dress-Up Darling | Series | S01 | Sono Bisque Doll wa Koi wo Suru | |
