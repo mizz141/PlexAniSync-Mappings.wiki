@@ -77,8 +77,10 @@
 | Gintama | Series | S01-S04, S05, S06, S07, S08, S09, S10 | S01, S02, S03, S04, S05, Slip Arc, Silver Soul Arc + Silver Soul Arc Second Half War |  |
 | Grimgar of Fantasy & Ash | Series | S01 | S01 |  |
 | Gunslinger Girl | Series | S01, S02 | S01, S02 |  |
+| Haganai: I Don't Have Many Friends | Series | S01, S02 | Haganai, Haganai NEXT |  |
 | Haikyu!! | Series | S01, S02, S03, S04 | S01, S02, Karasuno VS Shiratorizawa, To the Top 1 + To the Top 2 |  |
 | Hamatora | Series | S01, S02 | S01, S02 |  |
+| Heaven's Lost Property| | Series | S01, S02 | Heaven's Lost Property, Heaven's Lost Property: Forte |  |
 | Highschool DxD | Series | S01, S02, S03, S04 | S01, NEW, BorN, HERO |  |
 | Higurashi - When They Cry GOU | Series | S01, S02 | Gou, Sotsu | Seperate entries for Ni, Rei, Kai and the new Gou and Sotsu. |
 | How a Realist Hero Rebuilt the Kingdom | Series | S01 | S01P1 + S01P2 | |
@@ -94,6 +96,7 @@
 | Ixion Saga: Dimension Transfer | Series | S01 | S01 |  |
 | Jin-Roh: The Wolf Brigade | Movie | S01 | S01 |  |
 | JoJo's Bizarre Adventure (2012) | Series | S01, S02, S03, S04, S05 | S01, Stardust Crusaders + Egypt Battle, Unbreakable Diamond, Golden Wind, Stone Ocean |  |
+| Jormungand | Series | S01, S02 | Jormungand, Jormungand: Perfect Order |  |
 | K | Series | S01, S02 | K, Return of Kings |  |
 | K: SEVEN STORIES R:B - BLAZE | Movie | S01 | S01 |  |
 | Kaguya-sama: Love Is War | Series | S01, S02, S03 |S01, ?, Ultra Romantic |  |
@@ -228,18 +231,22 @@
 | Patlabor 2: The Movie | Movie | S01 | S01 |  |
 | Police in a Pod | Series | S01 | Hakozume: Koban Joshi no Gyakushuu | |
 | Psycho-Pass | Series | S01, S02, S03 | S01, S02, S03 |  |
+| Queen's Blade | Series | S01, S02 | Queen's Blade: The Exiled Virgin, Queen's Blade: Inheritor of the Throne | |
 | Rage of Bahamut | Series | S01, S02 | Genesis, Virgin Soul |  |
 | Redline | Movie | S01 | S01 |  |
+| Rosario + Vampire | Series | S01, S02 | Rosario + Vampire, Rosario + Vampire Capu2 |  |
 | Rurouni Kenshin | Series | S01, S02, S03 | S01, S02, S03 |
 | Re:ZERO -Starting Life in Another World- | Series | S01, S02 | S01, S02P1 + S02P2 |  |
 | Requiem of the Rose King | Series | S01 | Baraou no Souretsu | |
 | Rusted Armors | Series | S01 | Sabiiro no Armor: Reimei | |
+| Saekano: How to Raise a Boring Girlfriend | Series | S01, S02 | Saekano: How to Raise a Boring Girlfriend, Saekano: How to Raise a Boring Girlfriend ♭ |  |
 | Saga of Tanya the Evil | Series | S01, S02 | S01, S02 | |
 | Sailor Moon | Series | S01, S02, S03, S04, S05 | S01, S02, S03, S04, S05 |  |
 | Sailor Moon Crystal | Series | S01, S02 | S01, S02 |  |
 | Saiyuki | Series | S01, S02, S03, S04 | Saiyuki, Saiyuki Reload, Saiyuki Gunlock, SAIYUKI RELOAD BLAST | |
 | Saiyuki Reload -Zeroin- | Series | S01 | Saiyuuki RELOAD: ZEROIN | |
 | Sasaki and Miyano | Series | S01 | Sasaki to Miyano | |
+| School Rumble | Series | S01, S02 | School Rumble, School Rumble 2nd Term |  |
 | Seraph of the End | Series | S01, S02 | S01, Battle in Nagoya |  |
 | Shelter | Music | Movie |  Shelter | Music Video released as an Anime. Plex treats it as a Movie. |
 | Sorcerous Stabber Orphen | Series | S01, S02 | S01, Battle of Kimluck |  |
@@ -263,6 +270,7 @@
 | The King's Avatar | Series | S01, S02, S03 | S01, S02, S03 |  |
 | The Melancholy of Haruhi Suzumiya | Series | S01 | The Melancholy of Haruhi Suzumiya (2009) |  |
 | The Rising of the Shield Hero | Series | S01, S02, S03 | S01, S02, S03 |  |
+| The Testament of Sister New Devil | Series | S01, S02 | The Testament of Sister New Devil, The Testament of Sister New Devil BURST |  |
 | The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat | Series | S01 | S01 |  |
 | The Seven Deadly Sins | Series | S01, S02, S03, S04 | S01, Signs of A Holy War, Revival of the Commandments, Imperial Wrath of the Gods, Dragon's Judgement |  |
 | The Slime Diaries | Series | S01 | The Slime Diaries |  |
@@ -275,6 +283,7 @@
 | Towa no Quon | Series | S01 | The Ephemeral Petala, Dancing Orchid in Chaos, The Complicity of Dreams, The Roaring Anxiety, The Return of the Invincible, Eternal Quon | The series is a movie series, every movie is another episode. |
 | Twin Star Exorcists | Series | S01 | S01 |  |
 | Vampire Knight | Series | S01 | S01 |  |
+| VanDread | Series | S01, S02 | Vandread, Vandread: the second stage |  |
 | When They Cry - Higurashi | Series | S01, S02, S03 | Ni, Kai, Rei | Seperate entries for Ni, Kai, Rei and the new Gou and Sotsu. |
 | With a Fogie Reincarnated as a Pretty Fantasy Girl | Series | S01 | Fantasy Bishoujo Juniku Ojisan to | |
 | World's End Harem | Series | S01 | S01 |  |
@@ -284,3 +293,6 @@
 | Yu-Gi-Oh! | Series | S01, S02, S03, S04, S05 | S01 |  |
 | YuruYuri: Happy Go Lily | Series | S01 | S01 |  |
 | Zombie Land Saga | Series | S01, S02 | S01, Revenge |  |
+***
+
+***
