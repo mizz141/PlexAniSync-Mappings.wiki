@@ -9,7 +9,28 @@ The Anilist token can be gotten from here: https://anilist.co/api/v2/oauth/autho
 
 **Installation of the Mappings**
 
-You can automate the mappings with a simple script that can be run with the "User Scripts" plugin (also in the Community Applications)
+There are 2 versions on how to install the mappings file into unraid
+
+### Version 1.3.17 and up
+
+Since 1.3.17 there is the option to use remote mappings, for this navigate into your PlexAniSync Appdata folder and create a custom_mappings.yaml file and edit it.
+```
+cd /mnt/user/appdata/
+cd PlexAniSync
+touch custom_mappings.yaml
+nano custom_mappings.yaml
+```
+
+Paste this:
+```
+remote-urls:
+  - https://raw.githubusercontent.com/mizz141/PlexAniSync-Mappings/master/custom_mappings.yaml
+```
+and save with CTRL+S, then exit with CTRL+X, restart the container and check for errors.
+
+### Version 1.3.16 and up
+
+You can also automate cloning the mappings with a simple script that can be run with the "User Scripts" plugin (also in the Community Applications)
 
 In the unRAID webterminal, input the following commands to clone the git repository:
 
