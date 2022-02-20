@@ -7,7 +7,7 @@ There are already defaults set for the Mappings, so no adjustment is needed from
 The Anilist token can be gotten from here: https://anilist.co/api/v2/oauth/authorize?client_id=1549&response_type=token
 
 
-**Installation of the Mappings**
+## Installation of the Mappings
 
 There are 2 versions on how to install the mappings file into unraid
 
