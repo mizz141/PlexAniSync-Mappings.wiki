@@ -256,6 +256,7 @@
 | Space Brothers | Series | S01, S02 | S01 |  |
 | Space pirate captain harlock | Movie |  | Harlock: Space Pirate |  |
 | Spice and Wolf | Series | S01, S02 | S01, S02 |  |
+| SPY x FAMILY | Series | S01 | S01 Cour 1, S01 Cour 2 |  |
 | Star Blazers: Space Battleship Yamato 2199 | Series | S01, S02 | 2199, 2202 |  |
 | Steins;Gate: The Movie − Load Region of Déjà Vu | Movie | S01 | S01 |  |
 | Sweetness & Lightning | Series | S01 | S01 |  |
