@@ -115,6 +115,7 @@
 | Lupin the Third: Goemon's Blood Spray | Movie | S01 | S01 |  |
 | Made in Abyss | Series | S01, S02 | S01, The Golden City of the Scorching Sun |  |
 | Magia Record: Puella Magi Madoka Magica Side Story | Series | S01, S02, S03 | S01, S02, Final Season |  |
+| Magical Girl Lyrical Nanoha | Series | S01 - S05 | S01 - S05 |  |
 | March Comes in Like a Lion | Series | S01, S02 | S01, S02 |  |
 | Magi: Adventure of Sinbad | Series | S01 | S01 |  |
 | My Little Sister Can't Be This Cute | Series | S01, S02 | S01, S02 |  |
