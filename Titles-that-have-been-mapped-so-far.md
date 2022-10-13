@@ -225,6 +225,7 @@
 | Muhyo & Roji's Bureau of Supernatural Investigation | Series | S01, S02 | S01, S02 |  |
 | My Dress-Up Darling | Series | S01 | Sono Bisque Doll wa Koi wo Suru | |
 | My Hero Academia | Series | S01, S02, S03, S04, S05, S06 | S01, S02, S03, S04, S05, S06 | |
+| My Isekai Life | Series | S01 | S01 |  |
 | My Teen Romantic Comedy SNAFU | Series | S01, S02, S03 | S01, Zoku, Kan |  |
 | My Next Life as a Villainess: All Routes Lead to Doom! | Series | S01, S02, S03 | S01, X |  |
 | Naruto | Series | S01, S02, S03, S04, S05 | S01 |  |
