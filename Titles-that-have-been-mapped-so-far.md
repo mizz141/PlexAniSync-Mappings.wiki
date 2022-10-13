@@ -9,6 +9,7 @@
 | A Silent Voice: The Movie | Movie | Movie | A Silent Voice |  |
 | Ah! My goddess | Series | S01,S02 | Oh! My Goddess(2005), Oh! My Goddess: Flights of Fancy |  |
 | AJIN | Series | S01, S02 | Ajin Demi-Human, Ajin Demi-Human 2 |  |
+| Akashic Records of Bastard Magical Instructor | Series | S01 | S01 | |
 | Akebi's Sailor Uniform | Series | S01 | Akebi-chan no Serafuku | |
 | Aldnoah.Zero | Series | S01 | S01 + S02 | AniList treats this as two seasons |  |
 | AOI SEKAI NO CHUUSHIN DE: World War Blue | Special | S01 | World War Blue |  |
@@ -40,6 +41,7 @@
 | Code Geass: Akito the Exiled 5: To Beloved Ones | Movie | S01 | S01 |  |
 | Code Geass: Lelouch of the Rebellion | Series | S01, S02 | R1, R2 |  |
 | Corpse Party: Tortured Souls | Series | S01 | Corpse Party |  |
+| D-Frag! | Series | S01 | S01 | |
 | Danganronpa | Series |  S01, S02 | Danganronpa, DR3 Future Arc | *note: It might be needed to change to TVDB Aired order to properly scan series.* |
 | Danganronpa 3: The End of Hope's Peak Academy - Despair Arc | Series |  S01 | Danganronpa 3: The End of Hope's Peak High School - Despair Arc |  |
 | Danmachi: Is It Wrong to Try to Pick Up Girls in a Dungeon? | Series |  S01, S02, S03 | S01, S02, S03 |  |
@@ -54,6 +56,7 @@
 | Dragon Ball Kai | Series | S01, S02 | S01 |  |
 | Dragon Ball Super | Series | S01 - S04 | S01 |  |
 | Dragon Ball Z | Series | S01 - S09 | S01 |  |
+| Dropkick on my Devil! | Series | S01, S02, S03 | S01, Dash, X |  |
 | Durarara!! | Series | S01, S02 | Durarara!!, Shou+Ten+Ketsu |  |
 | Encouragement of Climb | Series | S01, S02, S03, | S01, S02, S03, |  |
 | Fate/stay night: Unlimited Blade Works | Series | S01 | S01 + S02 | Anilist Episode 2 mapped to Plex Episode 1 due to TVDB having 25 episodes for S01 and a Special Episode (listed as Season 0) while Anilist has Special Episode included in total episode count, that is, 26. |
@@ -86,6 +89,7 @@
 | How a Realist Hero Rebuilt the Kingdom | Series | S01 | S01P1 + S01P2 | |
 | Hozuki's Coolheadedness | Series | S01, S02 | S01, S02P1 + S02P2 |  |
 | Hunter x Hunter (2011) | Series | S01, S02, S03 | S01 |  |
+| If Her Flag Breaks | Series | S01 | S01 |  |
 | Initial D | Series | S01, S02, S03, S04, S05, S06 | First, Second, Third, Fourth, Fifth, Final Stage |  |
 | Is the Order a Rabbit? | Series | S01, S02, S03 | S01, S02, BLOOM |  |
 | Is This A Zombie? | Series | S01, S02 | S01, S02 |  |
@@ -113,6 +117,7 @@
 | Magia Record: Puella Magi Madoka Magica Side Story | Series | S01, S02, S03 | S01, S02, Final Season |  |
 | March Comes in Like a Lion | Series | S01, S02 | S01, S02 |  |
 | Magi: Adventure of Sinbad | Series | S01 | S01 |  |
+| My Little Sister Can't Be This Cute | Series | S01, S02 | S01, S02 |  |
 | Magic Tree House | Movie | S01 | S01 |  |
 | Magi: The Labyrinth of Magic | Series | S01, S02 | The Labyrinth of Magic, The Kingdom of Magic |  |
 | Medaka Box | Series | S01, S02 | S01, Abnormal |  |
@@ -239,6 +244,7 @@
 | Rosario + Vampire | Series | S01, S02 | Rosario + Vampire, Rosario + Vampire Capu2 |  |
 | Rurouni Kenshin | Series | S01, S02, S03 | S01, S02, S03 |
 | Re:ZERO -Starting Life in Another World- | Series | S01, S02 | S01, S02P1 + S02P2 |  |
+| Redo of Healer | Series | S01 | S01 |  |
 | Requiem of the Rose King | Series | S01 | Baraou no Souretsu | |
 | Rusted Armors | Series | S01 | Sabiiro no Armor: Reimei | |
 | Saekano: How to Raise a Boring Girlfriend | Series | S01, S02 | Saekano: How to Raise a Boring Girlfriend, Saekano: How to Raise a Boring Girlfriend ♭ |  |
@@ -264,21 +270,24 @@
 | Symphogear | Series | S01, S02, S03, S04, S05 | Symphogear, G, GX, AXZ, XV |  |
 | Tamayura | Series | S01, S02 | S01, S02 |  |
 | Teasing Master Takagi-san | Series | S01, S02, S03 | S01, S02, S03 |  |
+| Tenjo Tenge | Series | S01 | S01 |  |
 | Terra Formars | Series | S01, S02 | S01, S02 |  |
 | That Time I Got Reincarnated as a Slime | Series | S01, S02 | S01, S02P1 + S02P2 |  |
 | The Case Study of Vanitas | Series | S01 | S01P1+S01P2 |  |
 | The Familiar of Zero | Series | S01, S02, S03, S04 | S01, Twin Moons, "Rondo" of Princess, F |  |
+| The Maid I Recently Hired Is Mysterious | Series | S01 | S01 |  |
 | The Future Diary | Series | S01 | S01 |  |
 | The Irregular at Magic High School | Series | S01, S02, S03 | S01, Visitor Arc, Reminiscence Arc |  |
 | The King's Avatar | Series | S01, S02, S03 | S01, S02, S03 |  |
-| The Melancholy of Haruhi Suzumiya | Series | S01 | The Melancholy of Haruhi Suzumiya (2009) |  |
+| The Melancholy of Haruhi Suzumiya | Series | S01, S02 | The Melancholy of Haruhi Suzumiya (2009) |  |
 | The Rising of the Shield Hero | Series | S01, S02, S03 | S01, S02, S03 |  |
 | The Testament of Sister New Devil | Series | S01, S02 | The Testament of Sister New Devil, The Testament of Sister New Devil BURST |  |
 | The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat | Series | S01 | S01 |  |
 | The Seven Deadly Sins | Series | S01, S02, S03, S04 | S01, Signs of A Holy War, Revival of the Commandments, Imperial Wrath of the Gods, Dragon's Judgement |  |
 | The Slime Diaries | Series | S01 | The Slime Diaries |  |
-| Thus Spoke Kishibe Rohan | Series | S01 |  |
+| Thus Spoke Kishibe Rohan | Series | S01 | S01 | |
 | The Way of the Househusband | Series | S01 | S01P1, S01P2 | |
+| The World God Only Knows | Series | S01, S02, S03 | S01, S02, S03 | |
 | Trinity Seven: Eternity Library & Alchemic Girl | Movie |  |  |  | 
 | Tokyo Ghoul | Series | S01, S02, S03 | Tokyo Ghoul, √A, re: + re:2 |  |
 | Tokyo Twenty Fourth Ward | Series | S01 | Tokyo 24th Ward | |
@@ -287,6 +296,7 @@
 | Twin Star Exorcists | Series | S01 | S01 |  |
 | Vampire Knight | Series | S01 | S01 |  |
 | VanDread | Series | S01, S02 | Vandread, Vandread: the second stage |  |
+| We Never Learn | Series | S01, S02 | S01, S02 |  |
 | When They Cry - Higurashi | Series | S01, S02, S03 | Ni, Kai, Rei | Seperate entries for Ni, Kai, Rei and the new Gou and Sotsu. |
 | With a Fogie Reincarnated as a Pretty Fantasy Girl | Series | S01 | Fantasy Bishoujo Juniku Ojisan to | |
 | World's End Harem | Series | S01 | S01 |  |
